@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thiesen20.github.io/thiesen20-website/sitemap.xml
